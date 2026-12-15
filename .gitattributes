@@ -1,0 +1,4 @@
+# Quebras de linha sempre LF, em qualquer sistema: os arquivos gerados no
+# Windows ficam byte a byte iguais aos gerados pelo GitHub Actions.
+* text=auto eol=lf
+*.png binary
