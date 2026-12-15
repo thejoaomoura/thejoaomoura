@@ -1,0 +1,118 @@
+{
+  "locales": ["pt", "en"],
+  "profile": {
+    "name": "João V. Moura",
+    "display_name": "JOÃO V. MOURA",
+    "role": "Analista de Sistemas Pleno",
+    "tagline": "Análise e Desenvolvimento de Sistemas · Fatec Ribeirão Preto",
+    "location": "Brasil",
+    "bio": "Tecnólogo em Análise e Desenvolvimento de Sistemas, com experiência em JavaScript/Node.js, Python, C#, MySQL, PHP e HTML/CSS.",
+    "linkedin": "https://www.linkedin.com/in/joaovictorm22/",
+    "portfolio": "",
+    "email": ""
+  },
+  "github": {
+    "username": "thejoaomoura",
+    "include_private": false,
+    "exclude_languages": ["Jupyter Notebook"]
+  },
+  "portrait": {
+    "grid": 44,
+    "levels": 6,
+    "zoom": 1.2,
+    "offset_x": 0.0,
+    "offset_y": -0.2,
+    "contrast": 1.15,
+    "gamma": 1.7,
+    "dither": 0.15
+  },
+  "about": [
+    { "type": "feat", "text": "analista de sistemas pleno — JavaScript/Node.js, TypeScript, Python e C#" },
+    { "type": "edu", "text": "tecnólogo em Análise e Desenvolvimento de Sistemas pela Fatec Ribeirão Preto" },
+    { "type": "build", "text": "APIs, bots e automações de web scraping com Node.js" },
+    { "type": "mobile", "text": "apps multiplataforma com Flutter e Firebase" },
+    { "type": "ai", "text": "assistentes e ferramentas integrados à API da OpenAI" },
+    { "type": "next", "text": "construindo novos projetos", "pending": true }
+  ],
+  "stack": [
+    {
+      "category": "Frontend",
+      "items": [
+        { "name": "HTML5", "icon": "html5" },
+        { "name": "CSS3", "icon": "css3" },
+        { "name": "JavaScript", "icon": "javascript" },
+        { "name": "TypeScript", "icon": "typescript" },
+        { "name": "React", "icon": "react" },
+        { "name": "Next.js", "icon": "nextdotjs" }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "Node.js", "icon": "nodedotjs" },
+        { "name": "Python", "icon": "python" },
+        { "name": "C#", "icon": "csharp" },
+        { "name": "PHP", "icon": "php" }
+      ]
+    },
+    {
+      "category": "Mobile",
+      "items": [
+        { "name": "Flutter", "icon": "flutter" },
+        { "name": "Dart", "icon": "dart" }
+      ]
+    },
+    {
+      "category": "Database",
+      "items": [
+        { "name": "MySQL", "icon": "mysql" },
+        { "name": "Firebase", "icon": "firebase" }
+      ]
+    },
+    {
+      "category": "AI",
+      "items": [
+        { "name": "Claude", "icon": "claude" },
+        { "name": "Codex", "icon": "openai", "color": "#000000" }
+      ]
+    },
+    {
+      "category": "DevOps & Tools",
+      "items": [
+        { "name": "Git", "icon": "git" },
+        { "name": "GitHub", "icon": "github" },
+        { "name": "Actions", "icon": "githubactions" },
+        { "name": "Vercel", "icon": "vercel" }
+      ]
+    }
+  ],
+  "projects": {
+    "source": "pinned",
+    "limit": 4,
+    "repos": []
+  },
+  "footer": {
+    "message": "perfil atualizado diariamente via github actions"
+  },
+  "i18n": {
+    "en": {
+      "profile": {
+        "role": "Mid-level Systems Analyst",
+        "tagline": "Systems Analysis and Development · Fatec Ribeirão Preto",
+        "location": "Brazil",
+        "bio": "Technologist in Systems Analysis and Development, experienced in JavaScript/Node.js, Python, C#, MySQL, PHP and HTML/CSS."
+      },
+      "about": [
+        { "type": "feat", "text": "mid-level systems analyst — JavaScript/Node.js, TypeScript, Python and C#" },
+        { "type": "edu", "text": "technologist degree in Systems Analysis and Development, Fatec Ribeirão Preto" },
+        { "type": "build", "text": "APIs, bots and web scraping automations with Node.js" },
+        { "type": "mobile", "text": "cross-platform apps with Flutter and Firebase" },
+        { "type": "ai", "text": "assistants and tools built on the OpenAI API" },
+        { "type": "next", "text": "building new projects", "pending": true }
+      ],
+      "footer": {
+        "message": "profile updated daily via github actions"
+      }
+    }
+  }
+}

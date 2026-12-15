@@ -1,0 +1,57 @@
+name: update-profile
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # diariamente, 06:17 UTC (03:17 em Brasília)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config.json"
+      - "scripts/**"
+      - "requirements.txt"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      # Busca os dados, baixa o avatar, converte em pixel art, gera os SVGs
+      # dark/light, reescreve o README e valida tudo. Se a API falhar, o
+      # script usa data/cache.json e os arquivos existentes são preservados.
+      - name: Gerar perfil
+        env:
+          # PROFILE_TOKEN é opcional (ver SETUP.md); sem ele, o GITHUB_TOKEN
+          # padrão lê apenas dados públicos.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/main.py
+
+      - name: Commit somente se houver alterações
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README*.md assets data
+          if git diff --cached --quiet; then
+            echo "Sem alterações."
+          else
+            git commit -m "chore: atualiza perfil [skip ci]"
+            git push
+          fi
