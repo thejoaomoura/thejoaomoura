@@ -9,10 +9,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stack.svg"><img src="assets/dark/stack.svg" alt="stack — HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Node.js, Python, C#, PHP, Flutter, Dart, MySQL, Firebase, Claude, Codex, Git, GitHub, Actions, Vercel" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stats.svg"><img src="assets/dark/stats.svg" alt="stats — 164 commits, 149 pull requests, 3 issues, 2 estrelas, 18 repositórios" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/languages.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/languages.svg"><img src="assets/dark/languages.svg" alt="languages — HTML 27.2%, JavaScript 23.6%, TypeScript 22.1%, Python 9.5%, Objective-C 8.0%, outras 9.6%" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stats.svg"><img src="assets/dark/stats.svg" alt="stats — 165 commits, 7 pull requests, 3 issues, 2 estrelas, 19 repositórios" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/languages.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/languages.svg"><img src="assets/dark/languages.svg" alt="languages — HTML 25.3%, JavaScript 21.9%, TypeScript 20.5%, Python 16.0%, Objective-C 7.4%, outras 8.9%" width="49%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/streak.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/streak.svg"><img src="assets/dark/streak.svg" alt="streak — 26 contribuições no período, sequência atual de 2 dias, maior sequência de 4 dias" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/streak.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/streak.svg"><img src="assets/dark/streak.svg" alt="streak — 28 contribuições no período, sequência atual de 3 dias, maior sequência de 4 dias" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects/_header.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/projects/_header.svg"><img src="assets/dark/projects/_header.svg" alt="projects" width="100%"></picture>
 

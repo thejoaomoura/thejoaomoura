@@ -9,10 +9,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/stack.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/stack.svg"><img src="assets/en/dark/stack.svg" alt="stack — HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Node.js, Python, C#, PHP, Flutter, Dart, MySQL, Firebase, Claude, Codex, Git, GitHub, Actions, Vercel" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/stats.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/stats.svg"><img src="assets/en/dark/stats.svg" alt="stats — 164 commits, 149 pull requests, 3 issues, 2 stars, 18 repositories" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/languages.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/languages.svg"><img src="assets/en/dark/languages.svg" alt="languages — HTML 27.2%, JavaScript 23.6%, TypeScript 22.1%, Python 9.5%, Objective-C 8.0%, other 9.6%" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/stats.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/stats.svg"><img src="assets/en/dark/stats.svg" alt="stats — 165 commits, 7 pull requests, 3 issues, 2 stars, 19 repositories" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/languages.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/languages.svg"><img src="assets/en/dark/languages.svg" alt="languages — HTML 25.3%, JavaScript 21.9%, TypeScript 20.5%, Python 16.0%, Objective-C 7.4%, other 8.9%" width="49%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/streak.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/streak.svg"><img src="assets/en/dark/streak.svg" alt="streak — 26 contributions in the period, current streak of 2 days, longest streak of 4 days" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/streak.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/streak.svg"><img src="assets/en/dark/streak.svg" alt="streak — 28 contributions in the period, current streak of 3 days, longest streak of 4 days" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/dark/projects/_header.svg"><source media="(prefers-color-scheme: light)" srcset="assets/en/light/projects/_header.svg"><img src="assets/en/dark/projects/_header.svg" alt="projects" width="100%"></picture>
 
