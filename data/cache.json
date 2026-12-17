@@ -1,8 +1,8 @@
 {
  "calendar": {
-  "current_streak": 3,
+  "current_streak": 0,
   "longest_streak": 4,
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "total": 29,
   "weeks": [
    [
@@ -2317,6 +2317,12 @@
      "date": "2026-12-16",
      "level": 0,
      "weekday": 3
+    },
+    {
+     "count": 0,
+     "date": "2026-12-17",
+     "level": 0,
+     "weekday": 4
     }
    ]
   ]

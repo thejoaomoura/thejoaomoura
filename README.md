@@ -12,7 +12,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stats.svg"><img src="assets/dark/stats.svg" alt="stats — 166 commits, 7 pull requests, 3 issues, 2 estrelas, 19 repositórios" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/languages.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/languages.svg"><img src="assets/dark/languages.svg" alt="languages — HTML 25.3%, JavaScript 21.9%, TypeScript 20.5%, Python 16.0%, Objective-C 7.4%, outras 8.9%" width="49%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/streak.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/streak.svg"><img src="assets/dark/streak.svg" alt="streak — 29 contribuições no período, sequência atual de 3 dias, maior sequência de 4 dias" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/streak.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/streak.svg"><img src="assets/dark/streak.svg" alt="streak — 29 contribuições no período, sequência atual de 0 dias, maior sequência de 4 dias" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects/_header.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/projects/_header.svg"><img src="assets/dark/projects/_header.svg" alt="projects" width="100%"></picture>
 
